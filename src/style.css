@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #000;
+}
+
+canvas {
+  display: block;
+}
